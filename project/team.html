@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Team — MA Hair Studio</title>
+<meta name="description" content="Meet the barbers of MA Hair Studio — hand-picked, obsessive about the craft, and ready for your chair.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.member{position:relative;border:1px solid var(--line);background:var(--ink-2);overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.member:hover{transform:translateY(-8px);border-color:var(--bronze-dim)}
+.member .m-media{position:relative;overflow:hidden}
+.member .m-media .ph{height:340px;border:0;transition:transform .9s var(--ease)}
+.member:hover .m-media .ph{transform:scale(1.05)}
+.member .badge{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.5em .9em}
+.member .m-body{padding:24px}
+.member h3{font-family:var(--ff-display);text-transform:uppercase;font-size:1.7rem;line-height:1}
+.member .role{color:var(--bronze);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;margin:8px 0 14px}
+.member p{color:var(--cream-dim);font-size:.92rem}
+.member .specs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.member .specs span{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cream-dim);border:1px solid var(--line-strong);padding:.45em .8em;border-radius:50px}
+.member .m-book{display:inline-flex;align-items:center;gap:.5em;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--wa);transition:gap .3s}
+.member .m-book:hover{gap:.9em}
+.member .m-book svg{width:1.1em;height:1.1em}
+@media(max-width:880px){.team-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.team-grid{grid-template-columns:1fr}}
+
+.join{background:var(--ink-2);border:1px solid var(--line);padding:clamp(36px,6vw,72px);text-align:center}
+.join .lede{margin:14px auto 26px;max-width:48ch}
+
+.cta{position:relative;text-align:center;overflow:hidden;border-top:1px solid var(--line)}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 120% at 50% 0%,rgba(225,18,23,.18),transparent 60%)}
+.cta .cta-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+</style>
+</head>
+<body data-screen-label="Team">
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="MA Hair Studio home">
+      <img src="assets/ma-logo.png" alt="MA Hair Studio logo">
+      <span class="brand-tx">MA<small>Hair Studio</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="team.html" class="active">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn--wa" href="https://wa.me/15551234567?text=Hi%20MA%20Hair%20Studio%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97zm11.39-5.55c-.07-.12-.27-.2-.57-.35-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.52.71.31 1.27.49 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42z"/></svg>
+        <span class="lbl">Book</span>
+      </a>
+      <button class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">About</a>
+  <a href="team.html" class="active">Team</a>
+  <a href="contact.html">Contact</a>
+  <a class="btn btn--wa mwa" href="https://wa.me/15551234567?text=Hi%20MA%20Hair%20Studio%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" style="font-family:var(--ff-sans);font-size:.82rem">Book on WhatsApp</a>
+</div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a><span>/</span>Team</div>
+    <span class="eyebrow" data-reveal>The hands behind the cut</span>
+    <h1 class="display h-xl" style="margin:16px 0 18px" data-reveal>Meet the barbers</h1>
+    <p class="lede" data-reveal>Six hand-picked barbers, each with their own specialty. Pick a name you like the look of — or message us and we’ll match you.</p>
+  </div>
+</section>
+
+<section class="section--tight wrap">
+  <div class="team-grid">
+
+    <article class="member" data-reveal data-reveal-delay="0s">
+      <div class="m-media"><span class="badge">Founder</span><div class="ph ph--red" data-label="Portrait — Marco"></div></div>
+      <div class="m-body">
+        <h3>Marco A.</h3>
+        <div class="role">Master Barber</div>
+        <p>The original chair. If you want a textbook fade or a full restyle, this is the seat to book.</p>
+        <div class="specs"><span>Skin fades</span><span>Restyles</span><span>Classic</span></div>
+        <a class="m-book" href="https://wa.me/15551234567?text=Hi%2C%20I%27d%20like%20to%20book%20with%20Marco." target="_blank" rel="noopener">Book with Marco
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97z"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="member" data-reveal data-reveal-delay=".08s">
+      <div class="m-media"><span class="badge">Senior</span><div class="ph" data-label="Portrait — Dani"></div></div>
+      <div class="m-body">
+        <h3>Dani R.</h3>
+        <div class="role">Fades &amp; Beards</div>
+        <p>Lightning-fast and razor-sharp. The go-to for crisp fades and beard sculpting.</p>
+        <div class="specs"><span>Fades</span><span>Beard</span><span>Hot-towel</span></div>
+        <a class="m-book" href="https://wa.me/15551234567?text=Hi%2C%20I%27d%20like%20to%20book%20with%20Dani." target="_blank" rel="noopener">Book with Dani
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97z"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="member" data-reveal data-reveal-delay=".16s">
+      <div class="m-media"><span class="badge">Color</span><div class="ph" data-label="Portrait — Theo"></div></div>
+      <div class="m-body">
+        <h3>Theo M.</h3>
+        <div class="role">Color Specialist</div>
+        <p>From subtle grey blends to bold statement tones — the one to see when you want something new.</p>
+        <div class="specs"><span>Color</span><span>Grey camo</span><span>Bleach</span></div>
+        <a class="m-book" href="https://wa.me/15551234567?text=Hi%2C%20I%27d%20like%20to%20book%20with%20Theo." target="_blank" rel="noopener">Book with Theo
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97z"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="member" data-reveal data-reveal-delay="0s">
+      <div class="m-media"><div class="ph" data-label="Portrait — Sam"></div></div>
+      <div class="m-body">
+        <h3>Sam K.</h3>
+        <div class="role">Barber · Stylist</div>
+        <p>Texture, scissor work and longer styles. If your hair has a mind of its own, Sam tames it.</p>
+        <div class="specs"><span>Scissor</span><span>Texture</span><span>Styling</span></div>
+        <a class="m-book" href="https://wa.me/15551234567?text=Hi%2C%20I%27d%20like%20to%20book%20with%20Sam." target="_blank" rel="noopener">Book with Sam
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97z"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="member" data-reveal data-reveal-delay=".08s">
+      <div class="m-media"><div class="ph" data-label="Portrait — Leo"></div></div>
+      <div class="m-body">
+        <h3>Leo P.</h3>
+        <div class="role">Barber</div>
+        <p>Classic gentleman’s cuts and the smoothest cut-throat shave in the building.</p>
+        <div class="specs"><span>Classic</span><span>Shaves</span><span>Kids</span></div>
+        <a class="m-book" href="https://wa.me/15551234567?text=Hi%2C%20I%27d%20like%20to%20book%20with%20Leo." target="_blank" rel="noopener">Book with Leo
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97z"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="member" data-reveal data-reveal-delay=".16s">
+      <div class="m-media"><div class="ph ph--red" data-label="Portrait — Ash"></div></div>
+      <div class="m-body">
+        <h3>Ash T.</h3>
+        <div class="role">Junior Barber</div>
+        <p>Our rising star — trained in-house, full of fresh ideas, and friendly rates while she builds her book.</p>
+        <div class="specs"><span>Fades</span><span>Trims</span><span>Trends</span></div>
+        <a class="m-book" href="https://wa.me/15551234567?text=Hi%2C%20I%27d%20like%20to%20book%20with%20Ash." target="_blank" rel="noopener">Book with Ash
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97z"/></svg>
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- JOIN -->
+<section class="section--tight wrap">
+  <div class="join" data-reveal>
+    <span class="eyebrow eyebrow--center">We’re always looking</span>
+    <h2 class="display h-l" style="margin-top:14px">Barber? Join the chair.</h2>
+    <p class="lede">If you’re obsessive about the craft and want to grow with a studio that backs you, we want to hear from you.</p>
+    <a class="btn btn--light" href="contact.html">Get in touch</a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta">
+  <div class="wrap">
+    <span class="eyebrow eyebrow--center" data-reveal>Found your barber?</span>
+    <h2 class="display h-xl" style="margin-top:16px" data-reveal>Book their chair</h2>
+    <p class="lede" style="margin:0 auto;max-width:46ch" data-reveal>Message us with a name and a day that suits you — we’ll handle the rest.</p>
+    <div class="cta-actions" data-reveal>
+      <a class="btn btn--wa" href="https://wa.me/15551234567?text=Hi%20MA%20Hair%20Studio%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97zm11.39-5.55c-.07-.12-.27-.2-.57-.35-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.52.71.31 1.27.49 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42z"/></svg>
+        Book on WhatsApp
+      </a>
+      <a class="btn btn--ghost" href="gallery.html">See their work</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/ma-logo.png" alt="MA Hair Studio logo">
+        <p style="color:var(--cream-dim)">Precision barbering & grooming for the modern gentleman. Black chair, red brand, zero compromise.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a><br><a href="services.html">Services</a><br><a href="gallery.html">Gallery</a><br><a href="about.html">About</a><br><a href="team.html">Team</a><br><a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Tue – Fri · 9–8<br>Saturday · 9–6<br>Sunday · 10–4<br>Monday · Closed</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>14 Kingsway Parade<br>Cityside, CT1 2AB<br><br><a href="tel:+15551234567">+1 (555) 123-4567</a><br><a href="mailto:hello@mahairstudio.com">hello@mahairstudio.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 MA Hair Studio. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.3 1.7 3.8 4 4v2.6c-1.5.1-2.9-.3-4-1v6.4a5.7 5.7 0 1 1-5.7-5.7c.3 0 .6 0 .9.1v2.8a2.9 2.9 0 1 0 2 2.8V3h2.8z"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/15551234567?text=Hi%20MA%20Hair%20Studio%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Book on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .16 11.9C.16 5.33 5.5 0 12.06 0a11.8 11.8 0 0 1 8.4 3.49 11.8 11.8 0 0 1 3.48 8.41c0 6.57-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.7-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.46 0 9.9-4.43 9.9-9.88 0-5.46-4.43-9.9-9.9-9.9-5.45 0-9.88 4.44-9.88 9.9 0 2.22.65 3.88 1.74 5.62l-1 3.63 3.74-.97zm11.39-5.55c-.07-.12-.27-.2-.57-.35-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.52.71.31 1.27.49 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42z"/></svg>
+  <span class="wa-tx">Book on WhatsApp</span>
+</a>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
